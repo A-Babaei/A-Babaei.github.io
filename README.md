@@ -53,7 +53,6 @@ The portfolio also includes dedicated pages for [scientific figures](https://a-b
 
 Choose the version that best matches your purpose:
 
-- [Academic CV — PhD applications (PDF)](A-Babaei_Academic_CV_PhD_Application.pdf)
 - [Academic CV — editable Word document](A-Babaei_Academic_CV_PhD_Application.docx)
 - [Professional CV — work applications (PDF)](A-Babaei_Professional_CV.pdf)
 - [Professional CV — work applications (Word)](A-Babaei_Professional_CV_Work_Application.docx)
