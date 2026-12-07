@@ -27,7 +27,6 @@ logo-mark.webp
 logo-full.webp
 favicon.png
 social-preview.jpg
-A-Babaei_Academic_CV_PhD_Application.pdf
 A-Babaei_Academic_CV_PhD_Application.docx
 A-Babaei_Professional_CV_Work_Application.pdf
 A-Babaei_Professional_CV_Work_Application.docx
